@@ -1,8 +1,17 @@
-The project environment variables can be modified by creating or editing the `.env.local` file stored at `/`. 
+The project environment variables can be modified by modifying the `.next.config.js` file stored at `/`. 
 
 The following is an example:
 
-```toml
-# Displays additional information on the interface for debugging purposes
-NEXT_PUBLIC_DEV_MODE=false
+```js
+/** @type {import('next').NextConfig} */
+const nextConfig = {
+	reactStrictMode: true,
+	env: {
+		// Displays additional information on the interface for debugging purposes
+		DEV_MODE: false,
+	},
+};
+
+module.exports = nextConfig;
+
 ```
